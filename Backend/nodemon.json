@@ -1,5 +1,4 @@
-    {
-  "watch": ["index.js", "routes", "controllers", "models"],
-  "ignore": ["node_modules", "*.log"],
-  "ext": "js,json"
+{
+  "watch": ["server.js", "routes", "controllers", "models"],
+  "ext": "js json"
 }
